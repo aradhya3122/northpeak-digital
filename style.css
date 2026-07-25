@@ -462,7 +462,7 @@ input, select, textarea {
   margin-top: 0.85rem;
   font-size: 0.78rem;
   font-style: italic;
-  color: #7C7F87;
+  color: var(--color-text-on-ink-secondary);
 }
 
 /* ==========================================================================
