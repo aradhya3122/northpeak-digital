@@ -11,8 +11,8 @@
   --color-text-secondary: #5C5F66;
   --color-text-on-ink: #F5F5F3;
   --color-text-on-ink-secondary: #A9ABB2;
-  --color-accent: #b798be;
-  --color-accent-deep: #a858a9;
+  --color-accent: #ba5c86;
+  --color-accent-deep: #96304f;
   --color-accent-tint: #ECEBFF;
   --color-success: #1E8E5A;
   --color-success-bg: #E9F6EF;
@@ -447,7 +447,7 @@ input, select, textarea {
 }
 
 .section-heading-light .eyebrow {
-  color: #9F97FF;
+  color: #96dbe4;
 }
 
 .section-heading-light h2 {
@@ -537,7 +537,7 @@ input, select, textarea {
   margin: auto;
   width: 82%;
   height: 82%;
-  background: linear-gradient(155deg, var(--color-accent) 0%, #7A6CFF 100%);
+  background: linear-gradient(155deg, var(--color-accent) 0%, #bd6485 100%);
   border-radius: 28px;
   transform: rotate(-4deg);
   box-shadow: var(--shadow-lg);
